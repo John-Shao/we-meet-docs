@@ -247,7 +247,7 @@ NEXT_CACHE_REVISION=reset-20260907-1 bash deploy/aliyun-docs/build-and-push.sh
 ## 部署时须核对（占位 + ⚠️）
 
 - 全部密钥填 `secrets.env`（对应 `docs.values.yaml` 的 `${VAR}` 占位）：`DOCS_CLIENT_SECRET`、`DOCS_S2S_TOKEN`、`OSS_AK`/`OSS_SK`、`DOCS_DB_PASSWORD`/`DOCS_REDIS_PASSWORD`、`DJANGO_SECRET_KEY`、`Y_PROVIDER_API_KEY`、`COLLAB_SERVER_SECRET`、SMTP。
-- 域名：默认 `we-meet.online`；换 `jusiai.com` 全局替换。
+- 域名：默认 `we-meet.online`。
 - 镜像 tag：默认=**当前 commit 短 sha**（build/deploy 同 commit 自动一致，不用带 `TAG`）；`deploy-impress.sh` 注入 values 的 3 处 `${DOCS_IMAGE_TAG}`。显式 `TAG=xxx` 可覆盖，别用 latest。
 - 私有火山 CR：k3s 节点须配 `/etc/rancher/k3s/registries.yaml` 凭据（部署第 6 步），否则 impress 各 Pod `ImagePullBackOff`。
 - ⚠️ **docker.io mirror**：同文件还必须有 `mirrors.docker.io`（部署第 6 步）。缺了它，一旦 pause 基础镜像被 image GC 回收（或 k3s 升级换了 tag），**所有**新 Pod 都会卡 `FailedCreatePodSandBox`——`configs:` 覆盖写时最容易连带丢掉这一段。

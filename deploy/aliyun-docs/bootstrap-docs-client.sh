@@ -12,7 +12,7 @@
 # Run（在任意能访问 Keycloak 的机器）:
 #   KC_URL=https://id.we-meet.online KC_ADMIN_USER=admin KC_ADMIN_PASSWORD=<pass> \
 #     DOCS_HOST=docs.we-meet.online bash deploy/aliyun-docs/bootstrap-docs-client.sh
-# 换域名（jusiai.com）：把 KC_URL / DOCS_HOST 换成对应值即可。
+# 换域名：把 KC_URL / DOCS_HOST 换成对应值即可。
 
 set -euo pipefail
 

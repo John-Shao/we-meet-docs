@@ -10,7 +10,7 @@
 #
 # ⚠️ 本文件是对着 v5.4.1 的 documentation/examples/helm/impress.values.yaml 落的实值模板。
 #    所有 __占位__ 部署前替换；ListValue 类 env 是「逗号分隔纯字符串」不是 JSON 数组。
-#    换域名（如 jusiai.com）：全局替换 we-meet.online。
+#    换域名：全局替换 we-meet.online。
 # ---------------------------------------------------------------------------
 
 # ============ 顶层：OIDC client（chart 会注入到 backend）============
