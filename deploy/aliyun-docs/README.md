@@ -65,7 +65,7 @@
          - "https://<ID>.mirror.aliyuncs.com"
          - "https://docker.xuanyuan.me"    # 兜底；第三方源可用性会变，只当 fallback
    configs:
-     "jusi-cn-guangzhou.cr.volces.com":
+     "duo-agent-cn-guangzhou.cr.volces.com":
        auth:
          username: <火山CR用户名>   # 同 build-and-push.sh 的 REGISTRY_USER
          password: <火山CR密码>     # 同 build-and-push.sh 的 REGISTRY_PASS
@@ -211,7 +211,7 @@ bash deploy/aliyun-docs/deploy-impress.sh
 - 镜像到手前**别** `kubectl rollout restart`，只会多生成一批同样卡住的 Pod。
 - 根治按「部署顺序」第 6 步补齐 `mirrors:` 段（`configs:` 段必须一起保留）。
 - 可选加固：把 pause 镜像推到火山 CR，节点 `/etc/rancher/k3s/config.yaml` 加
-  `pause-image: jusi-cn-guangzhou.cr.volces.com/<ns>/pause:3.6` 后重启 k3s，pod sandbox 从此不依赖 docker.io。
+  `pause-image: duo-agent-cn-guangzhou.cr.volces.com/<ns>/pause:3.6` 后重启 k3s，pod sandbox 从此不依赖 docker.io。
 - 超时的那次发布处于 `failed` 状态，直接重跑 `deploy-impress.sh` 即可（会产生新 revision 和新 migrate Job），无需手工清理。
 
 ## Django 管理员账号

@@ -12,7 +12,7 @@
 # 用法：
 #   sudo bash deploy/aliyun-docs/check-node-registry.sh
 #   sudo ALIYUN_DOCKER_MIRROR=https://<ID>.mirror.aliyuncs.com bash deploy/aliyun-docs/check-node-registry.sh
-#   sudo PAUSE_IMAGE=jusi-cn-guangzhou.cr.volces.com/we-meet/pause:3.6 bash .../check-node-registry.sh
+#   sudo PAUSE_IMAGE=duo-agent-cn-guangzhou.cr.volces.com/we-meet/pause:3.6 bash .../check-node-registry.sh
 #
 # 退出码：0 = 通过（警告不阻断）；1 = 有阻断项，按输出里的命令修。
 set -euo pipefail
@@ -20,7 +20,7 @@ set -euo pipefail
 REGISTRIES_FILE="${REGISTRIES_FILE:-/etc/rancher/k3s/registries.yaml}"
 CONTAINERD_CONFIG="${CONTAINERD_CONFIG:-/var/lib/rancher/k3s/agent/etc/containerd/config.toml}"
 K3S_DATA_DIR="${K3S_DATA_DIR:-/var/lib/rancher/k3s}"
-CR_HOST="${CR_HOST:-jusi-cn-guangzhou.cr.volces.com}"
+CR_HOST="${CR_HOST:-duo-agent-cn-guangzhou.cr.volces.com}"
 DEFAULT_PAUSE_IMAGE="rancher/mirrored-pause:3.6"
 PROBE_TIMEOUT="${PROBE_TIMEOUT:-10}"
 DISK_WARN_PERCENT="${DISK_WARN_PERCENT:-85}"

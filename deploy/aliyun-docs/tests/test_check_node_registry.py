@@ -17,7 +17,7 @@ import unittest
 
 SCRIPT = Path(__file__).resolve().parents[1] / "check-node-registry.sh"
 BASH = shutil.which("bash")
-CR_HOST = "jusi-cn-guangzhou.cr.volces.com"
+CR_HOST = "duo-agent-cn-guangzhou.cr.volces.com"
 CR_PAUSE = CR_HOST + "/we-meet/pause:3.6"
 
 FAKE_K3S = r'''#!/usr/bin/env bash

@@ -21,7 +21,7 @@
 set -euo pipefail
 
 DOCS_REPO="${DOCS_REPO:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)}"  # 默认=本脚本所在仓库根
-REGISTRY="${REGISTRY:-jusi-cn-guangzhou.cr.volces.com}" # 火山 CR
+REGISTRY="${REGISTRY:-duo-agent-cn-guangzhou.cr.volces.com}" # 火山 CR
 NS="${NS:-we-meet}"                                    # 命名空间
 # 默认 tag = 当前 commit 短 sha（不用每次带 TAG；每 commit 唯一→helm 正常滚动、可追溯）。
 # 只取 HEAD 不带 -dirty：build 机与部署机在同一 commit 时算出的 sha 必然相同→自动对齐。

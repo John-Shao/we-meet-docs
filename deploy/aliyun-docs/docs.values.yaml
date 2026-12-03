@@ -20,7 +20,7 @@ oidc:
 
 # ============ backend 镜像 → 火山 CR we-meet 命名空间（自建，含简体中文）============
 image:
-  repository: jusi-cn-guangzhou.cr.volces.com/we-meet/impress-backend
+  repository: duo-agent-cn-guangzhou.cr.volces.com/we-meet/impress-backend
   pullPolicy: IfNotPresent
   tag: "${DOCS_IMAGE_TAG}"                         # 由 deploy-impress.sh 从 TAG 注入（与 build-and-push.sh 同值）；3 处统一、不再手改
 
@@ -146,7 +146,7 @@ backend:
 frontend:
   replicas: 1
   image:
-    repository: jusi-cn-guangzhou.cr.volces.com/we-meet/impress-frontend
+    repository: duo-agent-cn-guangzhou.cr.volces.com/we-meet/impress-frontend
     pullPolicy: IfNotPresent
     tag: "${DOCS_IMAGE_TAG}"
 
@@ -154,7 +154,7 @@ frontend:
 yProvider:
   replicas: 1
   image:
-    repository: jusi-cn-guangzhou.cr.volces.com/we-meet/impress-y-provider
+    repository: duo-agent-cn-guangzhou.cr.volces.com/we-meet/impress-y-provider
     pullPolicy: IfNotPresent
     tag: "${DOCS_IMAGE_TAG}"
   envVars:
